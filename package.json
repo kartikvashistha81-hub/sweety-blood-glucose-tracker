@@ -1,0 +1,16 @@
+{
+  "name": "sweety-blood-glucose-tracker",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Convenience scripts. Each part (server, client) is a separate npm project.",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "db:init": "npm --prefix server run db:init",
+    "seed": "npm --prefix server run seed",
+    "server": "npm --prefix server start",
+    "client": "npm --prefix client run dev",
+    "test": "npm --prefix server test",
+    "build": "npm --prefix client run build"
+  },
+  "license": "MIT"
+}
