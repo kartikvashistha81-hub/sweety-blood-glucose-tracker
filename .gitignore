@@ -9,3 +9,15 @@ build/
 .idea/
 .vscode/
 coverage/
+# Environment files - never upload secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+# Dependencies
+node_modules/
+# Build output
+dist/
+build/
+# Debug file
+server/check-db.js
