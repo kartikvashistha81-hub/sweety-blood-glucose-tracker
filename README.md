@@ -1,5 +1,3 @@
-# sweety-blood-glucose-tracker
-<<<<<<< HEAD
 # Sweety – Blood Glucose Tracker
 
 Sweety is a small full-stack web app where a registered user records up to four blood glucose readings a day (in **mg/dL**), manages them, and sees daily, month-to-date and previous-month reports with highest, lowest, average and count.
